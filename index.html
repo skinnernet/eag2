@@ -1,187 +1,172 @@
 <!DOCTYPE html>
+<!--
+################################ DO NOT REMOVE ################################
+
+WEB TEMPLATE CREATED BY IRON SPIDER - http://www.ironspider.ca/
+COPYRIGHT © Robert Darrell 2008 - All rights reserved.
+
+THE DISTRIBUTION, SALE OR LEASE OF THIS WEB TEMPLATE
+AND/OR THE ASSOCIATED BACKGROUND IMAGES IS STRICTLY PROHIBITED.
+
+################################ DO NOT REMOVE ################################
+-->
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>EaglerCraftX</title>
-     <meta name="description" content="Eaglercraft Web Clients Site">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords" content="Eaglercraft, EaglercraftX, Eaglercraft WASM, EaglercraftX WASM, EaglercraftWASM, EaglercraftXWASM, Minecraft, Eaglercraft Modded, EaglercraftModded, Astra Client, Astra, Resent Client, Resent, EaglerForge Client, Eaglerforge, Starlike Client, Starlike, Prism Client, Prism, EaglyMC Client, EaglyMC, Precision Client, Precision Client Beta, Precision Client Beta 2, Precision Beta, Precision Beta 2, Minecraft Web, Minecraft Online, MinecraftWeb, MinecraftOnline, Sandbox, Fun, Game, Games, Offline, Offline Game, Offline Games, Minecraft 1.8, Minecraft 1-8, Minecraft 1.5.2, Minecraft 1-5-2, Minecraft 1.7.3, Minecraft 1-7-3, Minecraft Infdev, 1.8, 1-8, 1.5.2, 1-5-2, 1.7.3, 1-7-3">
-    <link rel="icon" type="image/x-icon" href="images/eaglercommunity.png">
-    <link rel="stylesheet" href="css/styles.css">
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/eruda"></script>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2593894696548093"
-     crossorigin="anonymous"></script>
-    <script src="js/darkmode.js"></script>
-    <script src="js/ga4.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/popup.js"></script>
-    
-    <meta property="og:title" content="Eaglercraft Client Collections" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://www.eaglercraft.win" />
-<meta property="og:image" content="https://www.eaglercraft.win/images/eaglercommunity.png" />
-
-<meta property="og:description" 
-  content="Eaglercraft Client Collection Site. We have many clients to choose from!" />
-<meta property="og:site_name" content="Eaglercraft Client Collection Site" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eaglercraft on skinnernet</title>
+<meta name="description" content="Eaglercraft Web Clients Site">
+<meta name="keywords" content="Eaglercraft, EaglercraftX, Eaglercraft WASM, Minecraft, Eaglercraft Modded, Astra Client, Resent Client, EaglerForge, Starlike Client, Prism Client, EaglyMC Client">
+<link rel="icon" type="image/png" href="images/eaglercommunity.png">
+<link rel="stylesheet" href="main.css">
+<script src="js/jspi.js" defer></script>
+<script src="js/ga4.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/darkmode.js" defer></script>
+<meta property="og:title" content="Eaglercraft Client Collections">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.eaglercraft.win">
+<meta property="og:image" content="https://www.eaglercraft.win/images/eaglercommunity.png">
+<meta property="og:description" content="Eaglercraft Client Collection Site. We have many clients to choose from!">
+<meta property="og:site_name" content="Eaglercraft Client Collection Site">
 </head>
 <body>
-    <header>
-        <h1>Welcome to EaglerCraftX</h1>
-    </header>
-    <main>
-        <section class="darkmode">
-            <div calss="darkmodediv">
-                <label for="darkModeCheckbox">Dark Mode</label>
-                <input type="checkbox" id="darkModeCheckbox">
-            </div>
-        </section>
-        <section class="counter">
-            <p>Site views counter:</p>
-            <div align="center">
-                <img src="https://www.free-website-hit-counter.com/c.php?d=9&amp;id=177632&amp;s=16" border="0" alt="View Counter">
-            </div>
-        </section>
-        <section class="info">
-            <h2>NEW SITE IS OUT! CLICK BELOW</h2>
-            <a href="https://launcher.eaglercraft.win" class="dsc-btn" target="_blank">New Site</a>
-            <p>Please give our <a href="https://git.eaglercraft.win/EaglercraftX-Client-Collections/EaglercraftX-Site" target="_blank">Gitea repository</a> a star if you like this site.</p>
-            <p>Server List and Mod List also at the bottom if you need it.</p>
-            <p>Scroll down to the bottom for buttons/links.</p>
-            <p>WASM usually has better performance but may not work on some browsers</p>
-        </section>
-<div class="clientbutton">
-        <section class="clients">
-            <h2 class="pick-client">Pick a Client:</h2>
-            <label for="showModded">Show Modded Clients</label>
-            <input type="checkbox" id="showModded">
-            <div class="search-container">
-                <input type="text" id="search-bar" placeholder="Search Clients...">
-            </div>
-            <!-- Version 1.12 Section -->
-            <div id="desktopVersion112">
-                <p class="version-text">Version 1.12</p>
-                <div class="Container112">
-                    <a class="version-link filter-button" href="./eagler-files/1.12/Main/index.html">
-                        <button>Main 1.12 Client</button>
-                    </a>
-                    <a class="version-link filter-button" href="./eagler-files/wasm/1.12/Main/index.html">
-                        <button>Main 1.12 Client [WASM]</button>
-                    </a>
-                </div>
-            </div>
-            <!-- Version 1.8 Section -->
-            <div id="desktopVersion18">
-                <p class="version-text">Version 1.8</p>
-                <div class="Container18">
-                    <a class="version-link filter-button" href="./eagler-files/1.8/Main/index.html">
-                        <button>Main 1.8 Client</button>
-                    </a>
-                    <a class="version-link filter-button" href="./eagler-files/wasm/1.8/Main/index.html">
-                        <button>Main 1.8 Client [WASM]</button>
-                    </a>
-                    <a class="version-link filter-button" href="./eagler-files/1.8/resent4.0/index.html">
-                        <button>Resent Client 4.0</button>
-                    </a>
-                    <a class="version-link filter-button" href="./eagler-files/1.8/Shadow_Client_en_US.html">
-                        <button>Shadow Client</button>
-                    </a>
-                    <a class="version-link filter-button" href="./eagler-files/1.8/AstraClient/index.html">
-                        <button>Astra Client</button>
-                    </a>
-                    <a class="version-link filter-button" href="./eagler-files/wasm/1.8/AstraClient/index.html">
-                        <button>Astra Client [WASM]</button>
-                    </a>
-                </div>
-            </div>
-            <div id="moddedButtons">
-                <p class="version-text">Version 1.8 Modded Clients</p>
-                <div class="Container18">
-                    <a class="version-link filter-button" href="./eagler-files/modded/1.8/EaglerForge/index.html">
-                        <button>EaglerForge</button>
-                    </a>
-                    <a class="version-link filter-button" href="./eagler-files/modded/1.8/ef_u48_v2.7_minify.html">
-                        <button>EFI [u48 : v2.7]</button>
-                    </a>
-                    <a class="modded-buttons filter-button" href="./eagler-files/modded/1.8/Starlike/index.html">
-                        <button>Starlike Client</button>
-                    </a>
-                    <a class="modded-buttons filter-button" href="./eagler-files/modded/1.8/prism-client.html">
-                        <button>Prism Client</button>
-                    </a>
-                    <a class="modded-buttons filter-button" href="./eagler-files/modded/1.8/EaglyMC/index.html">
-                        <button>EaglyMC Client</button>
-                    </a>
-                    <a class="modded-buttons filter-button" href="./eagler-files/modded/wasm/1.8/EaglyMC/index.html">
-                        <button>EaglyMC Client [WASM]</button>
-                    </a>
-                </div>
-            </div>
-            <!-- Version 1.5.2 Section -->
-            <div id="desktopVersion152">
-                <p class="version-text">Version 1.5.2</p>
-                <div class="Container15">
-                    <a class="version-link filter-button" href="./eagler-files/1.5.2/main/index.html">
-                        <button>Main 1.5.2 Client</button>
-                    </a>
-                    <a class="version-link filter-button" href="./eagler-files/1.5.2/PrecisionBeta.html">
-                        <button>Precision Beta Client</button>
-                    </a>
-                    <a class="version-link filter-button" href="./eagler-files/1.5.2/precisionbeta2/index.html">
-                        <button>Precision Beta 2 Client</button>
-                    </a>
-                </div>
-            </div>
-            <!-- Other Section -->
-            <div id="desktopVersionOther">
-                <p class="version-text">Other Versions</p>
-                <div class="ContainerOther">
-                    <a class="version-link filter-button" href="./eagler-files/1.7.3/Main/index.html">
-                        <button>1.7.3 Beta Client</button>
-                    </a>
-                    <a class="version-link filter-button" href="./eagler-files/1.6.4/Main/index.html">
-                        <button>1.6.4 Client</button>
-                    </a>
-                    <a class="version-link filter-button" href="./eagler-files/1.2.2/Main/index.html">
-                        <button>1.2.6 Client</button>
-                    </a>
-                    <a class="version-link filter-button" href="./eagler-files/b1.3/Main/index.html">
-                        <button>b1.3 Client</button>
-                    </a>
-                    <a class="version-link filter-button" href="./eagler-files/infdev/Infdev-20100630-1.html">
-                        <button>Infdev Client</button>
-                    </a>
-                </div>
-            </div>
-        </section>
+<div class="Wrapper">
+<table class="Global" cellpadding="0" cellspacing="0" border="0">
+<tr><td class="top-spacer" colspan="2">&nbsp;</td></tr>
+<tr><td class="header-cell" colspan="2">
+</td></tr>
+<tr>
+<td class="MenuColTD">
+  <nav class="Menu" aria-label="Main navigation">
+    <a href="#welcome">Welcome</a>
+    <a href="#clients">Clients</a>
+    <a href="#moddedButtons">Modded Clients</a>
+    <a href="#resources">Resources</a>
+    <a href="#danger-zone">Danger Zone</a>
+    <div class="sidebar-tools">
+      <label for="darkModeCheckbox">Dark Mode</label>
+      <input type="checkbox" id="darkModeCheckbox">
+    </div>
+  </nav>
+</td>
+<td class="Content Padded">
+  <section id="welcome">
+    <h1 class="HeadingStyle">Welcome to EaglerCraftX</h1>
+    <p>Welcome to the Eaglercraft client collection. Choose a version below to launch a client.</p>
+    <div class="notice">
+      <h2 class="HeadingStyle">NEW SITE IS OUT! CLICK BELOW</h2>
+      <a href="https://launcher.eaglercraft.win" class="dsc-btn" target="_blank" rel="noopener">New Site</a>
+      <p>Please give our <a href="https://git.eaglercraft.win/EaglercraftX-Client-Collections/EaglercraftX-Site" target="_blank" rel="noopener">Gitea repository</a> a star if you like this site.</p>
+      <p>Server List and Mod List are also available at the bottom of this page.</p>
+      <p>WASM usually has better performance but may not work on some browsers.</p>
+    </div>
+    <div class="counter">
+      <p><strong>Site views counter:</strong></p>
+      <div class="counter-image"><img src="https://www.free-website-hit-counter.com/c.php?d=9&amp;id=177632&amp;s=16" alt="Site view counter"></div>
+    </div>
+  </section>
+
+  <section class="clients" id="clients">
+    <h2 class="HeadingStyle">Pick a Client</h2>
+    <div class="client-controls">
+      <label for="search-bar">Search clients:</label>
+      <input type="search" id="search-bar" placeholder="Search Clients..." autocomplete="off">
+      <label class="modded-toggle" for="showModded"><input type="checkbox" id="showModded"> Show Modded Clients</label>
+    </div>
+
+    <div class="client-group" id="desktopVersion112">
+      <h3 class="version-text">Version 1.12</h3>
+      <div class="client-links">
+        <a class="client-link filter-button" href="./eagler-files/1.12/Main/index.html">Main 1.12 Client</a>
+        <a class="client-link filter-button" href="./eagler-files/wasm/1.12/Main/index.html">Main 1.12 Client [WASM]</a>
+      </div>
+    </div>
+
+    <div class="client-group" id="desktopVersion18">
+      <h3 class="version-text">Version 1.8</h3>
+      <div class="client-links">
+        <a class="client-link filter-button" href="./eagler-files/1.8/Main/index.html">Main 1.8 Client</a>
+        <a class="client-link filter-button" href="./eagler-files/wasm/1.8/Main/index.html">Main 1.8 Client [WASM]</a>
+        <a class="client-link filter-button" href="./eagler-files/1.8/resent4.0/index.html">Resent Client 4.0</a>
+        <a class="client-link filter-button" href="./eagler-files/1.8/Shadow_Client_en_US.html">Shadow Client</a>
+        <a class="client-link filter-button" href="./eagler-files/1.8/AstraClient/index.html">Astra Client</a>
+        <a class="client-link filter-button" href="./eagler-files/wasm/1.8/AstraClient/index.html">Astra Client [WASM]</a>
+      </div>
+    </div>
+
+    <div class="client-group modded-group" id="moddedButtons">
+      <h3 class="version-text">Version 1.8 Modded Clients</h3>
+      <div class="client-links">
+        <a class="client-link filter-button" href="./eagler-files/modded/1.8/EaglerForge/index.html">EaglerForge</a>
+        <a class="client-link filter-button" href="./eagler-files/modded/1.8/ef_u48_v2.7_minify.html">EFI [u48 : v2.7]</a>
+        <a class="client-link filter-button" href="./eagler-files/modded/1.8/Starlike/index.html">Starlike Client</a>
+        <a class="client-link filter-button" href="./eagler-files/modded/1.8/prism-client.html">Prism Client</a>
+        <a class="client-link filter-button" href="./eagler-files/modded/1.8/EaglyMC/index.html">EaglyMC Client</a>
+        <a class="client-link filter-button" href="./eagler-files/modded/wasm/1.8/EaglyMC/index.html">EaglyMC Client [WASM]</a>
+      </div>
+    </div>
+
+    <div class="client-group" id="desktopVersion152">
+      <h3 class="version-text">Version 1.5.2</h3>
+      <div class="client-links">
+        <a class="client-link filter-button" href="./eagler-files/1.5.2/main/index.html">Main 1.5.2 Client</a>
+        <a class="client-link filter-button" href="./eagler-files/1.5.2/PrecisionBeta.html">Precision Beta Client</a>
+        <a class="client-link filter-button" href="./eagler-files/1.5.2/precisionbeta2/index.html">Precision Beta 2 Client</a>
+      </div>
+    </div>
+
+    <div class="client-group" id="desktopVersionOther">
+      <h3 class="version-text">Other Versions</h3>
+      <div class="client-links">
+        <a class="client-link filter-button" href="./eagler-files/1.7.3/Main/index.html">1.7.3 Beta Client</a>
+        <a class="client-link filter-button" href="./eagler-files/1.6.4/Main/index.html">1.6.4 Client</a>
+        <a class="client-link filter-button" href="./eagler-files/1.2.2/Main/index.html">1.2.6 Client</a>
+        <a class="client-link filter-button" href="./eagler-files/b1.3/Main/index.html">b1.3 Client</a>
+        <a class="client-link filter-button" href="./eagler-files/infdev/Infdev-20100630-1.html">Infdev Client</a>
+      </div>
+    </div>
+    <p class="no-results" id="no-results" hidden>No clients match that search.</p>
+  </section>
+
+  <section class="danger-zone" id="danger-zone">
+    <h2 class="HeadingStyle">Danger Zone</h2>
+    <p>Reset all locally stored site data for this browser.</p>
+    <button type="button" class="clr-btn" id="open-clear-modal">Reset All Local Data</button>
+    <button type="button" id="devtools-button">Devtools</button>
+    <div id="clr-data-model" class="modal" role="dialog" aria-modal="true" aria-labelledby="clear-title" hidden>
+      <div class="modal-content">
+        <h2 id="clear-title">DANGER ZONE</h2>
+        <p>Are you sure you want to clear all your local storage data?</p>
+        <button type="button" id="confirm-clear">Yes</button>
+        <button type="button" class="cancel-btn" id="cancel-clear">Cancel</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="resources" class="resources">
+    <h2 class="HeadingStyle">More Resources</h2>
+    <p>Useful links and project information.</p>
+    <p><a href="https://git.eaglercraft.win/EaglercraftX-Client-Collections/EaglercraftX-Site" target="_blank" rel="noopener">Gitea Repository</a></p>
+    <p><a href="https://servers.eaglercraft.com/" target="_blank" rel="noopener">Server List</a></p>
+    <p><a href="https://eaglerrinth.github.io/" target="_blank" rel="noopener">EaglerRinth Mod List</a></p>
+  </section>
+</td>
+</tr>
+<tr><td colspan="2" class="Footer">
+  <div class="FooterWrap">
+    <div>We are not affiliated with EaglerCraft, Eagtek, Microsoft, or Mojang. We solely host these clients for you to play on.</div>
+    <div>By using this site you agree to Google Analytics being used on this site.</div>
+    <div class="footer-links">
+      <a href="https://git.eaglercraft.win/EaglercraftX-Client-Collections/EaglercraftX-Site" target="_blank" rel="noopener">Gitea Repository</a>
+      <a href="https://servers.eaglercraft.com/" target="_blank" rel="noopener">Server List</a>
+      <a href="https://eaglerrinth.github.io/" target="_blank" rel="noopener">EaglerRinth Mod List</a>
+    </div>
+    <div class="Copyright">Copyright &copy; EaglerCraftX</div>
+  </div>
+</td></tr>
+</table>
 </div>
-        <section class="danger-zone">
-            <h3>DANGER ZONE</h3>
-            <a onclick="openClrModal();" class="clr-btn">Reset All Local Data</a>
-            <a onclick="eruda.init();">
-                <button>Devtools</button>
-            </a>
-            <div id="clr-data-model" class="modal">
-                <div class="modal-content">
-                    <h2>DANGER ZONE</h2>
-                    <p>Are you sure you want to clear all your local storage data?</p>
-                    <button>Yes</button>
-                    <button class="cancel-btn">Cancel</button>
-                </div>
-            </div>
-        </section>
-    </main>
-    <footer class="footer">
-        <p>We are not affiliated with EaglerCraft, Eagtek, Microsoft, or Mojang. We solely host these clients for you to play on.</p>
-        <p>By using this site you agree to Google Analytics being used on this site.</p>
-        <a href="https://git.eaglercraft.win/EaglercraftX-Client-Collections/EaglercraftX-Site" class="source-btn" target="_blank">Gitea Repository</a>
-        <a href="https://servers.eaglercraft.com/" target="_blank">
-            <button class="server-list">Server List</button>
-        </a>
-        <a href="https://eaglerrinth.github.io/" target="_blank">
-            <button class="eaglerrinth-mod-list">EaglerRinth Mod List</button>
-        </a>
-    </footer>
 </body>
 </html>

@@ -36,3 +36,14 @@ You are welcome to open a pull request to contribute!
 > [!CAUTION]
 > You may get DMCA'ed by Minecraft which is why I added the message above. **Remove at your own risk!**.
   
+
+
+---
+
+## Template54 integration
+
+This repository's landing page has been integrated into the supplied Template54 website layout. The original Template54 image assets and visual styling files are retained in the repository root (`main.css`, `page-bg.jpg`, `header-bg.jpg`, `temp-header-bg.jpg`, `footer.jpg`, `footer2.jpg`, `menu_button.jpg`, `menu_right_border.gif`, and the supplied logo files).
+
+The Eaglercraft client launch links intentionally continue to point to `./eagler-files/...`. The `eagler-files` directory is not included in this package; restore it separately when adding the client files to the GitHub repository.
+
+`index.html` is the GitHub Pages entry point. `index.htm` is kept as a matching compatibility copy.
